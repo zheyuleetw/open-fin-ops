@@ -1,0 +1,30 @@
+{
+  "app": {
+    "title": "Open Fin-Ops",
+    "subtitle": "跨平台財務資料聚合中心。精密監控雲端支出，實現工程團隊的預算透明化。",
+    "total_spend": "本月預估總支出",
+    "sync_button": "同步資料",
+    "syncing": "同步中...",
+    "connecting": "正在連線至本地引擎...",
+    "no_platforms": "尚未配置任何平台",
+    "configure_prompt": "請編輯根目錄下的 config.json 以開始監控。",
+    "view_guide": "查看接入指南 →",
+    "supported_platforms": "支援的平台：",
+    "select_guide": "選擇平台以查看接入指南",
+    "engine_status": "引擎狀態：運作中",
+    "global_view": "全域視角",
+    "non_custodial": "非託管架構",
+    "supported_catalog": "支援平台全覽",
+    "supported_catalog_desc": "查看所有受支援雲端平台的 API 接入指南與配置範例。"
+  },
+  "card": {
+    "estimated": "預估",
+    "sync_failed": "同步失敗",
+    "synced_at": "同步於 {{time}}"
+  },
+  "modal": {
+    "guide_title": "接入指南: ",
+    "close_btn": "了解並關閉",
+    "not_found": "# 錯誤\n找不到該平台的接入指南。"
+  }
+}

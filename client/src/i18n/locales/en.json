@@ -1,0 +1,30 @@
+{
+  "app": {
+    "title": "Open Fin-Ops",
+    "subtitle": "Cross-platform cloud cost aggregator. Precision engineered for engineering teams with a 'Digital Gold' aesthetic.",
+    "total_spend": "Total Est. Monthly Spend",
+    "sync_button": "Sync Data",
+    "syncing": "Syncing...",
+    "connecting": "Connecting to local engine...",
+    "no_platforms": "No platforms configured yet",
+    "configure_prompt": "Please edit config.json in the root directory to start monitoring.",
+    "view_guide": "View Setup Guide →",
+    "supported_platforms": "Supported Platforms:",
+    "select_guide": "Select a platform to view integration guide",
+    "engine_status": "Engine Status: Active",
+    "global_view": "Global View",
+    "non_custodial": "Non-custodial",
+    "supported_catalog": "Supported Providers",
+    "supported_catalog_desc": "Browse API setup guides and configuration examples for all supported cloud platforms."
+    },
+  "card": {
+    "estimated": "EST.",
+    "sync_failed": "Sync Failed",
+    "synced_at": "Synced at {{time}}"
+  },
+  "modal": {
+    "guide_title": "Setup Guide: ",
+    "close_btn": "Got it & Close",
+    "not_found": "# Error\nGuide not found for this platform."
+  }
+}

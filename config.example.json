@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "currency": "USD",
+  "refreshInterval": 3600,
+  "platforms": {
+    "gcp-billing": {
+      "type": "gcp",
+      "displayName": "Google Cloud Platform",
+      "enabled": false,
+      "config": {
+        "projectId": "${GCP_PROJECT_ID}",
+        "datasetId": "${GCP_BILLING_DATASET}",
+        "tableName": "${GCP_BILLING_TABLE}",
+        "keyFilePath": "keys/gcp-service-account.json"
+      }
+    },
+    "render-main": {
+      "type": "render",
+      "displayName": "Render.com",
+      "enabled": false,
+      "config": {
+        "apiKey": "${RENDER_API_KEY}"
+      }
+    },
+    "neon-db": {
+      "type": "neon",
+      "displayName": "Neon Serverless Postgres",
+      "enabled": false,
+      "config": {
+        "apiKey": "${NEON_API_KEY}",
+        "projectId": "${NEON_PROJECT_ID}",
+        "plan": "launch",
+        "customComputeRate": 0.106,
+        "customStorageRate": 0.35
+      }
+    },
+    "cloudflare-prod": {
+      "type": "cloudflare",
+      "displayName": "Cloudflare",
+      "enabled": false,
+      "config": {
+        "accountId": "${CLOUDFLARE_ACCOUNT_ID}",
+        "apiToken": "${CLOUDFLARE_API_TOKEN}"
+      }
+    },
+    "mock-test": {
+      "type": "mock",
+      "displayName": "Mock Platform (Testing)",
+      "enabled": true,
+      "config": {
+        "testSecret": "${TEST_SECRET_KEY}"
+      }
+    }
+  }
+}
